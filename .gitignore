@@ -1,0 +1,36 @@
+# Compiled / build artifacts
+*.class
+*.jar
+!lib/**/*.jar
+/build/
+/dist/
+/target/
+/nbproject/private/
+
+# Archives & large media (excluded to keep repo lightweight)
+*.rar
+*.zip
+*.7z
+*.avi
+*.mp4
+*.mkv
+*.mov
+*.iso
+
+# Installers accidentally bundled with legacy project exports
+*.exe
+*.msi
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+*.log
+*.tmp
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

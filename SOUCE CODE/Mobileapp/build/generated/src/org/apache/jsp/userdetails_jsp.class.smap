@@ -1,0 +1,17 @@
+SMAP
+userdetails_jsp.java
+JSP
+*S JSP
+*F
++ 0 userdetails.jsp
+userdetails.jsp
+*L
+1,130:51
+130,2:181
+132:183,3
+133:186
+134,6:187,3
+140,4:205
+145,8:211
+152,83:219
+*E

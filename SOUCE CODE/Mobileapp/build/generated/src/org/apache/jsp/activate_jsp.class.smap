@@ -1,0 +1,10 @@
+SMAP
+activate_jsp.java
+JSP
+*S JSP
+*F
++ 0 activate.jsp
+activate.jsp
+*L
+1,27:48
+*E
